@@ -2,7 +2,7 @@
 
 ## Team members:
 - Prithvi Srivastava (Psriv1)
-- David Manuel (GitHubUserB)
+- David Manuel (David-m-code)
 
 ## Project description:
 
